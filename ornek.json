@@ -1,0 +1,7 @@
+{
+    "kitaplar": [
+        {"ad": "Sefiller", "yazar": "Victor Hugo", "isbn": "101", "adet": 3},
+        {"ad": "Simyaci", "yazar": "Paulo Coelho", "isbn": "102", "adet": 2}
+    ],
+    "odunc": []
+}
